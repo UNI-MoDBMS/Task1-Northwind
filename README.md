@@ -1,8 +1,6 @@
 # Task1-Northwind
 
-1) MS SQL Server https://github.com/cjlee/northwind
-2) postgresql https://dzone.com/articles/how-to-the-northwind-postgresql-sample-database-ru 
-3) MySQL https://github.com/dalers/mywind
+
 
 Define the query for each task. Copy it and the result (screenshot) to the .doc file. Uploa file to this repo
 
