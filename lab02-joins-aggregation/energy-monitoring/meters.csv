@@ -1,0 +1,5 @@
+meter_id,meter_code,location,installed_on,unit
+1,MTR-001,Block A - Ground floor,2024-06-01,kWh
+2,MTR-002,Block A - First floor,2024-06-01,kWh
+3,MTR-003,Block B - Main panel,2024-06-15,kWh
+4,MTR-004,Workshop,2024-07-01,kWh
